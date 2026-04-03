@@ -1,0 +1,360 @@
+.invest-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.invest-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+.invest-header h1 {
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.invest-header p {
+    color: var(--text-secondary);
+}
+
+/* Portfolio Summary */
+.portfolio-summary {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.summary-main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.portfolio-summary .summary-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.portfolio-summary .summary-card .label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.portfolio-summary .summary-card .value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.portfolio-summary .summary-card.returns .value {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.portfolio-summary .summary-card .value.positive {
+    color: var(--success);
+}
+
+.summary-chart {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+}
+
+.summary-chart h3 {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.summary-chart .chart-container {
+    height: 200px;
+}
+
+/* Investment Options */
+.investment-options {
+    margin-bottom: 2.5rem;
+}
+
+.investment-options h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.option-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    transition: all var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.option-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+}
+
+.option-card.primary::before {
+    background: var(--primary);
+}
+
+.option-card.secondary::before {
+    background: var(--success);
+}
+
+.option-card.accent::before {
+    background: var(--warning);
+}
+
+.option-card:hover {
+    border-color: var(--border-active);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.option-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-lg);
+    margin-bottom: 1rem;
+}
+
+.option-card.primary .option-icon {
+    background: rgba(99, 102, 241, 0.15);
+    color: var(--primary);
+}
+
+.option-card.secondary .option-icon {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--success);
+}
+
+.option-card.accent .option-icon {
+    background: rgba(245, 158, 11, 0.15);
+    color: var(--warning);
+}
+
+.option-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.option-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin-bottom: 1.25rem;
+}
+
+.option-stats {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.option-stats .stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.option-stats .stat-value {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.option-stats .stat-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-transform: capitalize;
+}
+
+.option-action {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: auto;
+}
+
+.option-card.secondary .option-action {
+    color: var(--success);
+}
+
+.option-card.accent .option-action {
+    color: var(--warning);
+}
+
+/* Recent Investments */
+.recent-investments {
+    margin-bottom: 2rem;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.section-header h2 {
+    font-size: 1.25rem;
+}
+
+.investments-list {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.investment-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    transition: background var(--transition-fast);
+}
+
+.investment-item:last-child {
+    border-bottom: none;
+}
+
+.investment-item:hover {
+    background: var(--bg-hover);
+}
+
+.inv-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.inv-name {
+    font-weight: 600;
+}
+
+.inv-type {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.inv-amount {
+    font-weight: 600;
+    min-width: 120px;
+    text-align: right;
+}
+
+.inv-returns {
+    font-weight: 600;
+    min-width: 80px;
+    text-align: right;
+}
+
+.inv-returns.positive {
+    color: var(--success);
+}
+
+.inv-returns.negative {
+    color: var(--error);
+}
+
+.inv-status {
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-left: 1.5rem;
+}
+
+.inv-status.active {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--success);
+}
+
+/* Disclaimer */
+.disclaimer-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    border-radius: var(--radius-lg);
+}
+
+.disclaimer-card svg {
+    color: var(--warning);
+    flex-shrink: 0;
+}
+
+.disclaimer-card p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+    .portfolio-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-main {
+        grid-template-columns: 1fr;
+    }
+
+    .options-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .invest-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .investment-item {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .inv-amount,
+    .inv-returns {
+        min-width: auto;
+    }
+
+    .inv-status {
+        margin-left: 0;
+    }
+}

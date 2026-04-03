@@ -1,0 +1,234 @@
+.my-courses-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.my-courses-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.my-courses-page .page-header h1 {
+    font-size: 1.75rem;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.filter-tab {
+    padding: 0.5rem 1rem;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    transition: all var(--transition-fast);
+}
+
+.filter-tab:hover {
+    border-color: var(--primary);
+    color: var(--text-primary);
+}
+
+.filter-tab.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+.my-courses-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.my-course-card {
+    display: flex;
+    gap: 1.5rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+    transition: all var(--transition-fast);
+}
+
+.my-course-card:hover {
+    border-color: var(--border-active);
+}
+
+.my-course-card .course-image {
+    width: 120px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-muted);
+    border-radius: var(--radius-md);
+    position: relative;
+    flex-shrink: 0;
+}
+
+.my-course-card .course-emoji {
+    font-size: 2.5rem;
+}
+
+.completed-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--success);
+    border-radius: var(--radius-full);
+    color: white;
+}
+
+.my-course-card .course-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.my-course-card .course-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+}
+
+.my-course-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.my-course-card .instructor {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.more-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border-radius: var(--radius-sm);
+    color: var(--text-muted);
+    transition: all var(--transition-fast);
+}
+
+.more-btn:hover {
+    background: var(--bg-muted);
+    color: var(--text-primary);
+}
+
+.progress-section {
+    margin-bottom: 1rem;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+.progress-section .progress-bar {
+    height: 6px;
+}
+
+.progress-fill.completed {
+    background: var(--success);
+}
+
+.my-course-card .course-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+}
+
+.last-accessed {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.course-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-md);
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: all var(--transition-fast);
+}
+
+.action-btn.certificate {
+    background: transparent;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.action-btn.certificate:hover {
+    background: rgba(245, 158, 11, 0.1);
+}
+
+.action-btn.continue {
+    background: var(--primary);
+    color: white;
+}
+
+.action-btn.continue:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 768px) {
+    .my-courses-page .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .my-course-card {
+        flex-direction: column;
+    }
+
+    .my-course-card .course-image {
+        width: 100%;
+        height: 120px;
+    }
+
+    .my-course-card .course-footer {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+
+    .course-actions {
+        width: 100%;
+    }
+
+    .action-btn {
+        flex: 1;
+        justify-content: center;
+    }
+}

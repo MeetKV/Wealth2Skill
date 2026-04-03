@@ -1,0 +1,172 @@
+/* ===============================================
+   HISTORY PAGE
+   =============================================== */
+
+.history-page {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.history-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.history-page h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.375rem;
+}
+
+.history-page .page-header p {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.header-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.history-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.history-stats .stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 1rem;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+}
+
+.history-stats .stat-value {
+    display: block;
+    font-size: 1.375rem;
+    font-weight: 700;
+    color: var(--text-heading);
+    margin-bottom: 0.2rem;
+}
+
+.history-stats .stat-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.timeline-section h2 {
+    font-size: 1.125rem;
+    margin-bottom: 1.25rem;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+}
+
+.timeline-item {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.timeline-marker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.marker-dot {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    flex-shrink: 0;
+}
+
+.marker-dot.primary {
+    background: var(--primary-50);
+    color: var(--primary);
+}
+
+.marker-dot.secondary {
+    background: rgba(99, 102, 241, 0.08);
+    color: var(--secondary);
+}
+
+.marker-dot.accent {
+    background: var(--warning-bg);
+    color: var(--warning);
+}
+
+.marker-dot.success {
+    background: var(--success-bg);
+    color: var(--success);
+}
+
+.marker-line {
+    width: 2px;
+    flex: 1;
+    background: var(--border-color);
+    margin: 0.375rem 0;
+    min-height: 32px;
+}
+
+.timeline-content {
+    flex: 1;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    box-shadow: var(--shadow-xs);
+}
+
+.content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.375rem;
+    flex-wrap: wrap;
+    gap: 0.375rem;
+}
+
+.timeline-content h3 {
+    font-size: 0.9375rem;
+}
+
+.timeline-date {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.timeline-content p {
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .history-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-actions {
+        width: 100%;
+    }
+
+    .header-actions .btn {
+        flex: 1;
+        justify-content: center;
+    }
+}

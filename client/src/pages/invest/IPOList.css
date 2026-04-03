@@ -1,0 +1,263 @@
+.ipo-list-page {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ipo-list-page .page-header {
+    margin-bottom: 2rem;
+}
+
+.ipo-list-page h1 {
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.ipo-list-page .page-header p {
+    color: var(--text-secondary);
+}
+
+.ipo-section {
+    margin-bottom: 2.5rem;
+}
+
+.ipo-section h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.ipo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.ipo-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-xl);
+    padding: 1.5rem;
+    transition: all var(--transition-normal);
+}
+
+.ipo-card:hover {
+    border-color: var(--border-active);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.ipo-card.open {
+    border-left: 3px solid var(--success);
+}
+
+.ipo-card.upcoming {
+    border-left: 3px solid var(--accent);
+}
+
+.ipo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.ipo-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+}
+
+.ipo-card .sector {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.status-badge {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    white-space: nowrap;
+}
+
+.status-badge.open {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--success);
+}
+
+.status-badge.upcoming {
+    background: rgba(245, 158, 11, 0.15);
+    color: var(--accent);
+}
+
+.ipo-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.detail-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.detail-row span {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}
+
+.detail-row strong {
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+.ipo-dates {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.date-item {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.gmp-indicator {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    background: var(--bg-muted);
+    border-radius: var(--radius-md);
+    margin-bottom: 1rem;
+}
+
+.gmp-label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.gmp-value {
+    font-weight: 700;
+}
+
+.gmp-value.positive {
+    color: var(--success);
+}
+
+.listed-table-container {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+.listed-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.listed-table th,
+.listed-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.listed-table th {
+    background: var(--bg-muted);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.listed-table tbody tr:hover {
+    background: var(--bg-hover);
+}
+
+.listed-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.company-name {
+    font-weight: 600;
+}
+
+.sector-tag {
+    padding: 0.2rem 0.6rem;
+    background: var(--bg-muted);
+    border-radius: var(--radius-sm);
+    font-size: 0.7rem;
+    color: var(--text-muted);
+}
+
+.listing-gain {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-weight: 600;
+}
+
+.listing-gain.positive {
+    color: var(--success);
+}
+
+.listing-gain.negative {
+    color: var(--error);
+}
+
+.text-muted {
+    color: var(--text-muted);
+}
+
+.font-bold {
+    font-weight: 600;
+}
+
+.info-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1.25rem;
+    background: rgba(99, 102, 241, 0.1);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    border-radius: var(--radius-lg);
+}
+
+.info-card svg {
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+.info-card strong {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.info-card p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+    margin: 0;
+}
+
+@media (max-width: 1024px) {
+    .ipo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .listed-table-container {
+        overflow-x: auto;
+    }
+
+    .listed-table {
+        min-width: 600px;
+    }
+}
