@@ -1,4 +1,4 @@
-# 💰 Wealth2Skill
+# Wealth2Skill
 
 **Wealth2Skill** is a full-stack financial literacy and skill development platform that empowers users to **Learn**, **Earn**, **Invest**, and manage their **Wallet** — all in one place. Built with React and Node.js, it features AI-powered assistance, an admin panel, and a comprehensive dashboard.
 
